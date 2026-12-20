@@ -1,7 +1,7 @@
 ---
 pubDate: 2026-12-20
 title: "Why Is My Writing Not Improved?"
-slug: why-is-my-writing-not-improve
+slug: why-is-my-writing-not-improved
 ---
 
 I write English essays for UoPeople assignments every week. One assignment requires at least about 200-500 words. Each unit has one to two assignments per course. I take only one course per term.
